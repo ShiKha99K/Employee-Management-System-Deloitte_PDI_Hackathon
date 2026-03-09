@@ -22,25 +22,25 @@ public class Employee {
 
     // Validation for name, email, department, salary, and designation
 
-    @NotNull(message = "Name cannot be null")
+    @NotBlank(message = "Name cannot be null or blank")
     @Size(min = 3, max = 40)
     @Pattern(regexp = "^[a-zA-Z ]+$", message = "Name must contain only letters and spaces")
     private String name;
 
-    @NotNull(message = "Email cannot be null")
+    @NotBlank(message = "Email cannot be null or blank")
     @Email(message = "Email should be valid")
     private String email;
 
-    @NotNull(message = "Department cannot be null")
+    @NotBlank(message = "Department cannot be null or blank")
     @Pattern(regexp = "^[A-Za-z ]+$", message = "Department must contain only letters and spaces")
     @Size(min = 2, max = 30)
     private String department;
 
-    @NotNull(message = "Salary cannot be null")
+    @NotBlank(message = "Salary cannot be null or blank")
     @Min(value = 0, message = "Salary must be a positive number")
     private double salary;
 
-    @NotNull(message = "Designation cannot be null")
+    @NotBlank(message = "Designation cannot be null or blank")
     @Pattern(regexp = "^[A-Za-z ]+$", message = "Designation must contain only letters and spaces")
     @Size(min = 2, max = 30)
     private String designation;
@@ -122,3 +122,4 @@ public class Employee {
                 '}';
     }
 }
+
