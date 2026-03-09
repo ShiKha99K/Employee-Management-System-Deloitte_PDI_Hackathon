@@ -1,0 +1,20 @@
+Employee Management System
+Problem Statement
+Build a REST API using Spring Boot to manage employee information in an organization.
+The system must support CRUD operations with input validation, exception handling, pagination, and sorting.
+Example Fields
+    :id
+    :name
+    :email
+    :department
+    :salary
+    :designation
+
+// Example json for creating employee:
+     {
+     "name": "John Doe",
+     "email": "", // Error
+     "department": "Engineering",
+     "salary": 75000,
+     "designation": "Software Engineer"
+     }
